@@ -1,0 +1,26 @@
+{
+  "name": "my-react-native-app",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "start": "expo start",
+    "android": "expo start --android",
+    "ios": "expo start --ios",
+    "web": "expo start --web"
+  },
+  "dependencies": {
+    "@expo/metro-runtime": "^55.0.11",
+    "@react-navigation/bottom-tabs": "^7.16.1",
+    "@react-navigation/native": "^7.2.4",
+    "expo": "~55.0.25",
+    "expo-status-bar": "~55.0.6",
+    "react": "^19.2.6",
+    "react-dom": "^19.2.6",
+    "react-native": "0.83.6",
+    "react-native-safe-area-context": "^5.8.0",
+    "react-native-screens": "^4.25.1",
+    "react-native-vector-icons": "^10.3.0",
+    "react-native-web": "^0.21.2"
+  },
+  "private": true
+}
